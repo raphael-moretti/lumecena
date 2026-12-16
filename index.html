@@ -1,115 +1,150 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LumeCena — Vídeos que vendem para a sua empresa</title>
-<meta name="description" content="Vídeo comercial cinematográfico com IA para empresas locais: hamburgueria, barbearia, loja, café, cosméticos. Pacotes fechados a partir de R$ 79,90, entrega em 48h úteis após o briefing.">
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LumeCena — Comercial da sua empresa em 48h, a partir de R$ 79,90</title>
+<meta name="description" content="Vídeo comercial com IA para empresas locais, sem gravar nada. Preço fechado a partir de R$ 79,90, ideia aprovada por você, entrega em 48h úteis.">
 <style>
-:root{--preto:#0a0a0c;--grafite:#141418;--dourado:#c9a227;--dourado-claro:#e8c766;--creme:#f5efe0;--cinza:#a8a29a}
-*{box-sizing:border-box}body{margin:0;background:var(--preto);color:var(--creme);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-header{padding:28px 0 8px;text-align:center}
-.logo{font-size:30px;letter-spacing:.35em;color:var(--dourado);text-transform:uppercase}
-.logo small{display:block;font-size:11px;letter-spacing:.5em;color:var(--cinza);margin-top:4px}
-h1{font-size:clamp(30px,6vw,48px);line-height:1.15;text-align:center;margin:36px 0 12px}
-h1 em{color:var(--dourado-claro);font-style:normal}
-.lead{text-align:center;color:var(--cinza);font-size:18px;max-width:640px;margin:0 auto 8px}
-h2{font-size:28px;text-align:center;margin:56px 0 8px;color:var(--dourado-claro)}
-.sub{text-align:center;color:var(--cinza);margin:0 auto 28px;max-width:600px}
-.videos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:640px){.videos{grid-template-columns:1fr}}
-figure{margin:0;background:var(--grafite);border:1px solid #2a2a30;border-radius:14px;padding:12px}
-video{width:100%;border-radius:8px;display:block;background:#000}
-figcaption{text-align:center;color:var(--cinza);font-size:14px;padding:10px 4px 2px}
-.pacotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.pacotes{grid-template-columns:1fr}}
-.pacote{background:var(--grafite);border:1px solid #2a2a30;border-radius:16px;padding:26px 22px;display:flex;flex-direction:column}
-.pacote.destaque{border-color:var(--dourado);box-shadow:0 0 0 1px var(--dourado),0 18px 40px rgba(201,162,39,.15)}
-.selo{align-self:center;background:var(--dourado);color:var(--preto);font-size:12px;letter-spacing:.15em;padding:4px 14px;border-radius:99px;text-transform:uppercase;margin-bottom:12px}
-.pacote h3{margin:0;text-align:center;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
-.preco{text-align:center;font-size:40px;color:var(--dourado-claro);margin:14px 0 2px}
-.preco small{font-size:16px;color:var(--cinza)}
-.pacote ul{list-style:none;padding:0;margin:16px 0 22px;color:var(--cinza);font-size:15px}
-.pacote li{padding:5px 0 5px 22px;position:relative}
-.pacote li:before{content:"✦";position:absolute;left:0;color:var(--dourado);font-size:12px;top:8px}
-.btn{display:block;text-align:center;background:var(--dourado);color:var(--preto);font-weight:bold;text-decoration:none;padding:15px 20px;border-radius:10px;font-size:17px;margin-top:auto}
-.btn:hover{background:var(--dourado-claro)}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
-@media(max-width:760px){.passos{grid-template-columns:1fr}}
-.passo{background:var(--grafite);border-radius:14px;padding:24px 18px}
-.passo b{display:block;font-size:30px;color:var(--dourado);margin-bottom:8px}
-.passo p{color:var(--cinza);margin:0;font-size:15px}
-details{background:var(--grafite);border-radius:12px;padding:16px 20px;margin-bottom:12px}
-summary{cursor:pointer;font-size:17px;color:var(--dourado-claro)}
-details p{color:var(--cinza);margin:10px 0 0}
-.nota{text-align:center;color:var(--cinza);font-size:14px;max-width:640px;margin:28px auto 0}
-footer{text-align:center;color:var(--cinza);font-size:14px;padding:48px 20px 90px}
-footer a{color:var(--dourado-claro)}
-.fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(10,10,12,.94);border-top:1px solid #2a2a30;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:center}
-.fixo span{color:var(--cinza);font-size:15px}.fixo b{color:var(--dourado-claro);font-size:19px}
-.fixo a{background:var(--dourado);color:var(--preto);font-weight:bold;text-decoration:none;padding:12px 22px;border-radius:10px}
-</style>
-</head>
-<body>
+:root{--preto:#070708;--grafite:#141418;--dourado:#e0b62e;--claro:#ffd95e;--creme:#fff8e6;--cinza:#b8b2a4}
+*{box-sizing:border-box}body{margin:0;background:var(--preto);color:var(--creme);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+.topo{background:var(--dourado);color:#000;text-align:center;font-weight:900;padding:10px;font-size:15px;letter-spacing:.04em}
+header{text-align:center;padding:26px 0 0}.logo{font-family:Georgia,serif;font-size:34px;letter-spacing:.35em;color:var(--dourado);text-transform:uppercase}
+.logo small{display:block;font-size:11px;letter-spacing:.55em;color:var(--cinza);margin-top:4px}
+h1{font-size:clamp(38px,8vw,68px);line-height:1.02;text-align:center;margin:34px 0 14px;font-weight:900;text-transform:uppercase}
+h1 em{color:var(--claro);font-style:normal;text-shadow:0 0 28px rgba(224,182,46,.45)}
+.lead{text-align:center;font-size:19px;color:var(--cinza);max-width:680px;margin:0 auto}
+.lead b{color:var(--creme)}
+.selos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0}
+.selo{border:2px solid var(--dourado);color:var(--claro);border-radius:99px;padding:8px 16px;font-weight:800;font-size:14px}
+.btn{display:block;text-align:center;background:linear-gradient(180deg,var(--claro),var(--dourado));color:#000;font-weight:900;text-decoration:none;padding:18px 24px;border-radius:14px;font-size:20px;box-shadow:0 12px 34px rgba(224,182,46,.35);text-transform:uppercase}
+.btn:hover{filter:brightness(1.07)}
+.cta-hero{max-width:520px;margin:8px auto 6px}
+.micro{text-align:center;color:var(--cinza);font-size:14px;margin:8px 0 0}
+h2{font-size:clamp(28px,5vw,42px);text-align:center;margin:64px 0 8px;font-weight:900;text-transform:uppercase}
+h2 em{color:var(--claro);font-style:normal}
+.sub{text-align:center;color:var(--cinza);margin:0 auto 26px;max-width:620px;font-size:17px}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:640px){.videos{grid-template-columns:1fr}}
+figure{margin:0;background:var(--grafite);border:2px solid var(--dourado);border-radius:18px;padding:12px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+video{width:100%;border-radius:10px;display:block;background:#000}
+figcaption{text-align:center;font-weight:800;padding:12px 4px 4px;font-size:16px}
+figcaption span{display:block;color:var(--cinza);font-weight:400;font-size:14px}
+.dores{background:var(--grafite);border-radius:18px;padding:28px;max-width:760px;margin:0 auto}
+.dores li{margin:10px 0;font-size:17px;color:var(--cinza)}.dores b{color:var(--creme)}
+.nichos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.nicho{background:var(--grafite);border:1px solid #333;border-radius:99px;padding:9px 18px;font-weight:700}
+.pacotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.pacotes{grid-template-columns:1fr}}
+.pacote{background:var(--grafite);border:1px solid #2c2c33;border-radius:18px;padding:28px 22px;display:flex;flex-direction:column}
+.pacote.destaque{border:3px solid var(--dourado);box-shadow:0 0 44px rgba(224,182,46,.28);transform:scale(1.02)}
+.tag{align-self:center;background:var(--dourado);color:#000;font-weight:900;font-size:13px;padding:5px 16px;border-radius:99px;text-transform:uppercase;margin-bottom:12px}
+.pacote h3{text-align:center;margin:0;font-size:21px;text-transform:uppercase;letter-spacing:.06em}
+.para{text-align:center;color:var(--cinza);font-size:14px;margin:6px 0 0}
+.preco{text-align:center;font-size:48px;font-weight:900;color:var(--claro);margin:16px 0 0}
+.preco small{font-size:17px;color:var(--cinza)}
+.porvideo{text-align:center;color:var(--cinza);font-size:14px;margin:2px 0 0}
+.pacote ul{list-style:none;padding:0;margin:18px 0 24px;color:var(--cinza)}
+.pacote li{padding:6px 0 6px 26px;position:relative}.pacote li:before{content:"✓";position:absolute;left:0;color:var(--dourado);font-weight:900}
+.pacote .btn{margin-top:auto;font-size:17px;padding:16px}
+.compara{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:760px){.compara{grid-template-columns:1fr}}
+.comp{background:var(--grafite);border-radius:16px;padding:24px}.comp h3{margin-top:0}
+.comp p{color:var(--cinza)}.comp.vence{border:2px solid var(--dourado)}.comp.vence h3{color:var(--claro)}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}@media(max-width:760px){.passos{grid-template-columns:1fr 1fr}}
+.passo{background:var(--grafite);border-radius:16px;padding:22px 14px}.passo b{display:block;font-size:36px;color:var(--dourado)}
+.passo p{color:var(--cinza);font-size:15px;margin:6px 0 0}
+.garantia{border:2px dashed var(--dourado);border-radius:18px;padding:28px;text-align:center;max-width:760px;margin:0 auto}
+.garantia h3{font-size:24px;margin:0 0 8px;color:var(--claro)}.garantia p{color:var(--cinza);margin:0}
+details{background:var(--grafite);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:17px;font-weight:800;color:var(--claro)}details p{color:var(--cinza)}
+.final{text-align:center;padding:20px 0 10px}
+footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110px}footer a{color:var(--claro)}
+.fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(7,7,8,.96);border-top:2px solid var(--dourado);padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:center;z-index:9}
+.fixo span{color:var(--cinza)}.fixo b{color:var(--claro);font-size:20px}
+.fixo a{background:var(--dourado);color:#000;font-weight:900;text-decoration:none;padding:13px 24px;border-radius:12px;text-transform:uppercase}
+</style></head><body>
+<div class="topo">COMERCIAL PROFISSIONAL SEM GRAVAR NADA · ENTREGA EM 48H ÚTEIS</div>
 <div class="wrap">
 <header><div class="logo">LumeCena<small>vídeos que vendem</small></div></header>
 
-<h1>Sua empresa merece um vídeo <em>cinematográfico</em> — sem equipe, sem estúdio, sem reunião.</h1>
-<p class="lead">Vídeo comercial feito com IA para empresas locais: hamburgueria, barbearia, loja, café, cosméticos e mais. Preço fechado, escopo fechado, entrega em 48h úteis.</p>
+<h1>A promoção tá pronta.<br><em>E o vídeo?</em></h1>
+<p class="lead">A gente cria o <b>comercial da sua empresa com IA</b> — sem câmera, sem equipe, sem você aparecer. Você aprova a ideia, a gente produz e entrega pronto pra postar em <b>48h úteis</b>.</p>
+<div class="selos"><span class="selo">A partir de R$ 79,90</span><span class="selo">Preço fechado</span><span class="selo">Sem mensalidade</span><span class="selo">Revisão inclusa</span></div>
+<a class="btn cta-hero" href="#pacotes">Quero meu comercial →</a>
+<p class="micro">Pagamento único no Pix ou cartão · briefing no WhatsApp depois da compra</p>
 
-<h2>Veja o que a gente entrega</h2>
-<p class="sub">Exemplos reais do padrão LumeCena. Aperte o play.</p>
+<h2>Aperte o play. <em>É isso que você recebe.</em></h2>
+<p class="sub">Exemplos reais no padrão LumeCena. Imagina o seu produto aqui.</p>
 <div class="videos">
-<figure><video controls playsinline preload="metadata" poster="assets/poster-lumecena.jpg" src="assets/exemplo-lumecena.mp4"></video><figcaption>Vídeo de apresentação LumeCena — 30s</figcaption></figure>
-<figure><video controls playsinline preload="metadata" poster="assets/poster-cliente.jpg" src="assets/exemplo-cliente.mp4"></video><figcaption>Vídeo produzido para cliente</figcaption></figure>
+<figure><video controls playsinline preload="metadata" poster="assets/poster-lumecena.jpg" src="assets/exemplo-lumecena.mp4"></video><figcaption>🎬 Apresentação LumeCena<span>30 segundos · narração + trilha</span></figcaption></figure>
+<figure><video controls playsinline preload="metadata" poster="assets/poster-cliente.jpg" src="assets/exemplo-cliente.mp4"></video><figcaption>🍕 Feito para um cliente<span>Peixaria &amp; Pizzaria Phoenix · alimentação</span></figcaption></figure>
 </div>
 
-<h2>Pacotes fechados</h2>
-<p class="sub">Você escolhe, paga uma vez e só depois a gente conversa no WhatsApp para o briefing. Nada de orçamento surpresa.</p>
+<h2>Seja sincero: <em>já pensou isso?</em></h2>
+<div class="dores"><ul>
+<li>“A promoção é amanhã e <b>não tenho nada pra postar</b>.”</li>
+<li>“Postei a foto do produto e <b>ninguém chamou</b>.”</li>
+<li>“Videomaker é caro e <b>só tem agenda semana que vem</b>.”</li>
+<li>“O concorrente posta vídeo bonito <b>toda semana</b>.”</li>
+</ul><p style="color:var(--cinza);margin:14px 0 0">Foto parada não faz ninguém parar de rolar o feed. Vídeo faz sua empresa <b style="color:var(--creme)">parecer grande</b> — e é isso que a gente entrega.</p></div>
+
+<h2>Feito pro <em>seu segmento</em></h2>
+<div class="nichos"><span class="nicho">🍔 Hamburgueria</span><span class="nicho">🍕 Pizzaria</span><span class="nicho">💈 Barbearia</span><span class="nicho">☕ Café</span><span class="nicho">💄 Cosméticos</span><span class="nicho">👕 Loja</span><span class="nicho">🏋️ Academia</span><span class="nicho">🐾 Pet shop</span><span class="nicho">🔧 Serviços</span><span class="nicho">🏠 Imobiliária</span></div>
+
+<h2 id="pacotes">Escolha. Pague. <em>Receba em 48h.</em></h2>
+<p class="sub">Preço fechado, sem orçamento surpresa. Um único cliente novo já paga o vídeo.</p>
 <div class="pacotes">
-<div class="pacote">
-<h3>Essencial</h3>
-<p class="preco"><small>R$</small> 79,90</p>
-<ul><li>1 vídeo comercial de 15 segundos</li><li>Formato vertical 9:16 (Reels, TikTok, Shorts)</li><li>Trilha e textos na tela</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis após o briefing</li></ul>
-<a class="btn" href="#" data-pacote="essencial">Quero o Essencial</a>
+<div class="pacote"><h3>Essencial</h3><p class="para">Pra testar e postar já</p>
+<p class="preco"><small>R$</small> 79,90</p><p class="porvideo">pagamento único</p>
+<ul><li>1 vídeo comercial de 15s</li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Trilha + textos na tela</li><li>Ideia aprovada por você antes</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis</li></ul>
+<a class="btn" href="#" data-pacote="essencial">Quero o Essencial</a></div>
+
+<div class="pacote destaque"><span class="tag">★ Mais pedido</span><h3>Profissional</h3><p class="para">O comercial completo</p>
+<p class="preco"><small>R$</small> 147</p><p class="porvideo">pagamento único</p>
+<ul><li>1 vídeo comercial de 30s</li><li><b style="color:var(--creme)">Narração profissional inclusa</b></li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Roteiro pensado pro seu produto</li><li>Ideia aprovada por você antes</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis</li></ul>
+<a class="btn" href="#" data-pacote="profissional">Quero o Profissional</a></div>
+
+<div class="pacote"><h3>Pack 3 Vídeos</h3><p class="para">Conteúdo pro mês inteiro</p>
+<p class="preco"><small>R$</small> 297</p><p class="porvideo">sai R$ 99 por vídeo</p>
+<ul><li>3 vídeos comerciais de 30s</li><li>Narração profissional inclusa</li><li>Vertical 9:16 + quadrado 1:1</li><li>3 ângulos: produto, promoção, institucional</li><li>1 revisão por vídeo</li><li>Entrega em 48h úteis</li></ul>
+<a class="btn" href="#" data-pacote="pack">Quero o Pack</a></div>
 </div>
-<div class="pacote destaque">
-<span class="selo">Mais pedido</span>
-<h3>Profissional</h3>
-<p class="preco"><small>R$</small> 147</p>
-<ul><li>1 vídeo comercial de 30 segundos</li><li>Narração profissional inclusa</li><li>Formato vertical 9:16 (Reels, TikTok, Shorts)</li><li>Roteiro pensado para o seu produto</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis após o briefing</li></ul>
-<a class="btn" href="#" data-pacote="profissional">Quero o Profissional</a>
+<p class="micro" style="margin-top:18px">Produção artesanal, uma empresa por vez: os pedidos entram na fila por ordem de compra. Sem assinatura, sem contrato, sem fidelidade.</p>
+
+<h2>As outras opções <em>custam mais</em></h2>
+<div class="compara">
+<div class="comp"><h3>🎥 Videomaker</h3><p>Centenas de reais, agenda pra marcar, deslocamento e dias até receber.</p></div>
+<div class="comp"><h3>📱 Fazer sozinho</h3><p>Horas no aplicativo depois do expediente — e ainda fica com cara de amador.</p></div>
+<div class="comp vence"><h3>✦ LumeCena</h3><p><b style="color:var(--creme)">A partir de R$ 79,90</b>, ideia aprovada por você, pronto em 48h úteis, sem gravar nada.</p></div>
 </div>
-<div class="pacote">
-<h3>Pack 3 Vídeos</h3>
-<p class="preco"><small>R$</small> 297</p>
-<ul><li>3 vídeos comerciais de 30 segundos</li><li>Narração profissional inclusa</li><li>Vertical 9:16 + quadrado 1:1</li><li>Conteúdo para o mês inteiro</li><li>1 revisão por vídeo</li><li>Entrega em 48h úteis após o briefing</li></ul>
-<a class="btn" href="#" data-pacote="pack">Quero o Pack</a>
-</div>
-</div>
-<p class="nota">Pagamento único via Pix ou cartão. Sem assinatura, sem mensalidade. Não prometemos vendas, visualizações ou seguidores — prometemos um vídeo comercial profissional, no prazo, do jeito combinado.</p>
 
 <h2>Como funciona</h2>
 <div class="passos">
-<div class="passo"><b>1</b><p><strong>Você compra o pacote</strong> aqui na página, em menos de 2 minutos.</p></div>
-<div class="passo"><b>2</b><p><strong>Briefing no WhatsApp</strong>: você cai direto no nosso atendimento com as perguntas prontas — empresa, segmento, produto, estilo, logo e fotos.</p></div>
-<div class="passo"><b>3</b><p><strong>Recebe em 48h úteis</strong> o MP4 pronto para postar, com 1 revisão inclusa.</p></div>
+<div class="passo"><b>1</b><p><strong>Escolha e pague</strong><br>Pix ou cartão, em 2 minutos.</p></div>
+<div class="passo"><b>2</b><p><strong>Briefing no WhatsApp</strong><br>Você cai no nosso atendimento com as perguntas prontas: empresa, produto, logo, fotos.</p></div>
+<div class="passo"><b>3</b><p><strong>Você aprova a ideia</strong><br>Nada é produzido sem o seu ok.</p></div>
+<div class="passo"><b>4</b><p><strong>Receba e poste</strong><br>MP4 pronto em 48h úteis, revisão inclusa.</p></div>
 </div>
 
+<div style="height:36px"></div>
+<div class="garantia"><h3>🛡️ Você não paga pra ver surpresa</h3>
+<p>A ideia do vídeo é aprovada por você antes da produção, todo pacote tem revisão inclusa e, se desistir antes de a produção começar, vale o direito de arrependimento de 7 dias com reembolso. O que a gente não promete: vendas ou alcance — isso depende da sua oferta e da sua divulgação. A gente promete o comercial, no prazo, do jeito combinado.</p></div>
+
 <h2>Perguntas frequentes</h2>
-<details><summary>Preciso gravar alguma coisa?</summary><p>Não. O vídeo é produzido com IA a partir do seu briefing, da sua logo e das fotos do seu produto, se tiver. Você não precisa aparecer nem gravar nada.</p></details>
-<details><summary>Em quanto tempo recebo?</summary><p>48 horas úteis depois que o briefing estiver completo no WhatsApp. Se faltar alguma informação, a gente te chama antes de o prazo começar a contar.</p></details>
-<details><summary>E se eu não gostar?</summary><p>Todo pacote inclui 1 revisão: você aponta o que quer ajustar (texto, ritmo, trilha, chamada) e a gente refaz dentro do escopo contratado.</p></details>
-<details><summary>Serve para o meu tipo de negócio?</summary><p>Atendemos empresas locais em geral: alimentação, beleza, varejo, serviços, cosméticos e mais. Se o seu caso for muito específico, o briefing no WhatsApp confirma antes da produção.</p></details>
-<details><summary>Vocês garantem vendas?</summary><p>Não — e desconfie de quem garante. A gente entrega um vídeo comercial profissional, feito para apresentar bem o seu produto. O resultado depende também da sua oferta, do seu preço e de onde você divulga.</p></details>
+<details><summary>Preciso gravar ou aparecer?</summary><p>Não. O vídeo nasce com IA a partir do briefing, da sua logo e das fotos do produto, se tiver. Você não aparece nem grava nada.</p></details>
+<details><summary>Vai ficar com cara de robô?</summary><p>Você aprova a ideia antes e tem revisão inclusa pra ajustar texto, ritmo e trilha. A logo entra na edição a partir do seu arquivo, pra sair fiel — IA distorce letra dentro da cena, por isso a gente não deixa a marca por conta dela.</p></details>
+<details><summary>Em quanto tempo recebo?</summary><p>48 horas úteis depois do briefing completo e da ideia aprovada. Se faltar informação, a gente te chama antes de o prazo contar.</p></details>
+<details><summary>Posso usar em anúncio pago?</summary><p>Pode: Reels, TikTok, Shorts, Status e anúncios da sua empresa, sem prazo. O vídeo entregue é seu pra divulgar o seu negócio.</p></details>
+<details><summary>Serve pro meu negócio?</summary><p>Alimentação, beleza, varejo, serviços, cosméticos e mais. Promoção, lançamento, produto ou institucional — o briefing confirma o ângulo antes da produção.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Revisão inclusa em todo pacote. E antes de a produção começar, arrependimento em 7 dias com reembolso, conforme os Termos.</p></details>
+
+<div class="final">
+<h2>Seu cliente tá no Instagram agora.<br><em>Ele vai ver você ou o concorrente?</em></h2>
+<a class="btn cta-hero" href="#pacotes">Quero meu comercial →</a>
+<p class="micro">A partir de R$ 79,90 · pronto em 48h úteis · sem gravar nada</p>
+</div>
 
 <footer>LumeCena — vídeos que vendem<br><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Privacidade</a></footer>
 </div>
-<div class="fixo"><span>Vídeo comercial a partir de <b>R$ 79,90</b></span><a href="#" data-pacote="profissional">Quero meu vídeo</a></div>
+<div class="fixo"><span>Comercial pronto a partir de <b>R$ 79,90</b></span><a href="#pacotes">Quero o meu</a></div>
 <script>
 const CHECKOUT={essencial:"https://pay.kiwify.com.br/883pgmX",profissional:"https://pay.kiwify.com.br/E3Gx0uV",pack:"https://pay.kiwify.com.br/FgsxTSK"};
-document.querySelectorAll('[data-pacote]').forEach(function(a){a.addEventListener('click',function(e){var u=CHECKOUT[a.dataset.pacote];if(!u||u.indexOf('SUBSTITUIR')===0){e.preventDefault();alert('Checkout em configuração. Volte em instantes.');}else{a.href=u;}});});
+document.querySelectorAll('[data-pacote]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();location.href=CHECKOUT[a.dataset.pacote];});});
 </script>
-</body>
-</html>
+</body></html>
