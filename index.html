@@ -108,7 +108,7 @@ footer a{color:var(--dourado-claro)}
 </div>
 <div class="fixo"><span>Vídeo comercial a partir de <b>R$ 79,90</b></span><a href="#" data-pacote="profissional">Quero meu vídeo</a></div>
 <script>
-const CHECKOUT={essencial:"SUBSTITUIR_CHECKOUT_ESSENCIAL",profissional:"SUBSTITUIR_CHECKOUT_PROFISSIONAL",pack:"SUBSTITUIR_CHECKOUT_PACK"};
+const CHECKOUT={essencial:"https://pay.kiwify.com.br/883pgmX",profissional:"https://pay.kiwify.com.br/E3Gx0uV",pack:"https://pay.kiwify.com.br/FgsxTSK"};
 document.querySelectorAll('[data-pacote]').forEach(function(a){a.addEventListener('click',function(e){var u=CHECKOUT[a.dataset.pacote];if(!u||u.indexOf('SUBSTITUIR')===0){e.preventDefault();alert('Checkout em configuração. Volte em instantes.');}else{a.href=u;}});});
 </script>
 </body>
