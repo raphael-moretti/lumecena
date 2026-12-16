@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LumeCena — Vídeos que vendem para a sua empresa</title>
+<meta name="description" content="Vídeo comercial cinematográfico com IA para empresas locais: hamburgueria, barbearia, loja, café, cosméticos. Pacotes fechados a partir de R$ 79,90, entrega em 48h úteis após o briefing.">
+<style>
+:root{--preto:#0a0a0c;--grafite:#141418;--dourado:#c9a227;--dourado-claro:#e8c766;--creme:#f5efe0;--cinza:#a8a29a}
+*{box-sizing:border-box}body{margin:0;background:var(--preto);color:var(--creme);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px;text-align:center}
+.logo{font-size:30px;letter-spacing:.35em;color:var(--dourado);text-transform:uppercase}
+.logo small{display:block;font-size:11px;letter-spacing:.5em;color:var(--cinza);margin-top:4px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.15;text-align:center;margin:36px 0 12px}
+h1 em{color:var(--dourado-claro);font-style:normal}
+.lead{text-align:center;color:var(--cinza);font-size:18px;max-width:640px;margin:0 auto 8px}
+h2{font-size:28px;text-align:center;margin:56px 0 8px;color:var(--dourado-claro)}
+.sub{text-align:center;color:var(--cinza);margin:0 auto 28px;max-width:600px}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:640px){.videos{grid-template-columns:1fr}}
+figure{margin:0;background:var(--grafite);border:1px solid #2a2a30;border-radius:14px;padding:12px}
+video{width:100%;border-radius:8px;display:block;background:#000}
+figcaption{text-align:center;color:var(--cinza);font-size:14px;padding:10px 4px 2px}
+.pacotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:760px){.pacotes{grid-template-columns:1fr}}
+.pacote{background:var(--grafite);border:1px solid #2a2a30;border-radius:16px;padding:26px 22px;display:flex;flex-direction:column}
+.pacote.destaque{border-color:var(--dourado);box-shadow:0 0 0 1px var(--dourado),0 18px 40px rgba(201,162,39,.15)}
+.selo{align-self:center;background:var(--dourado);color:var(--preto);font-size:12px;letter-spacing:.15em;padding:4px 14px;border-radius:99px;text-transform:uppercase;margin-bottom:12px}
+.pacote h3{margin:0;text-align:center;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
+.preco{text-align:center;font-size:40px;color:var(--dourado-claro);margin:14px 0 2px}
+.preco small{font-size:16px;color:var(--cinza)}
+.pacote ul{list-style:none;padding:0;margin:16px 0 22px;color:var(--cinza);font-size:15px}
+.pacote li{padding:5px 0 5px 22px;position:relative}
+.pacote li:before{content:"✦";position:absolute;left:0;color:var(--dourado);font-size:12px;top:8px}
+.btn{display:block;text-align:center;background:var(--dourado);color:var(--preto);font-weight:bold;text-decoration:none;padding:15px 20px;border-radius:10px;font-size:17px;margin-top:auto}
+.btn:hover{background:var(--dourado-claro)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+@media(max-width:760px){.passos{grid-template-columns:1fr}}
+.passo{background:var(--grafite);border-radius:14px;padding:24px 18px}
+.passo b{display:block;font-size:30px;color:var(--dourado);margin-bottom:8px}
+.passo p{color:var(--cinza);margin:0;font-size:15px}
+details{background:var(--grafite);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-size:17px;color:var(--dourado-claro)}
+details p{color:var(--cinza);margin:10px 0 0}
+.nota{text-align:center;color:var(--cinza);font-size:14px;max-width:640px;margin:28px auto 0}
+footer{text-align:center;color:var(--cinza);font-size:14px;padding:48px 20px 90px}
+footer a{color:var(--dourado-claro)}
+.fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(10,10,12,.94);border-top:1px solid #2a2a30;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:center}
+.fixo span{color:var(--cinza);font-size:15px}.fixo b{color:var(--dourado-claro);font-size:19px}
+.fixo a{background:var(--dourado);color:var(--preto);font-weight:bold;text-decoration:none;padding:12px 22px;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">LumeCena<small>vídeos que vendem</small></div></header>
+
+<h1>Sua empresa merece um vídeo <em>cinematográfico</em> — sem equipe, sem estúdio, sem reunião.</h1>
+<p class="lead">Vídeo comercial feito com IA para empresas locais: hamburgueria, barbearia, loja, café, cosméticos e mais. Preço fechado, escopo fechado, entrega em 48h úteis.</p>
+
+<h2>Veja o que a gente entrega</h2>
+<p class="sub">Exemplos reais do padrão LumeCena. Aperte o play.</p>
+<div class="videos">
+<figure><video controls playsinline preload="metadata" poster="assets/poster-lumecena.jpg" src="assets/exemplo-lumecena.mp4"></video><figcaption>Vídeo de apresentação LumeCena — 30s</figcaption></figure>
+<figure><video controls playsinline preload="metadata" poster="assets/poster-cliente.jpg" src="assets/exemplo-cliente.mp4"></video><figcaption>Vídeo produzido para cliente</figcaption></figure>
+</div>
+
+<h2>Pacotes fechados</h2>
+<p class="sub">Você escolhe, paga uma vez e só depois a gente conversa no WhatsApp para o briefing. Nada de orçamento surpresa.</p>
+<div class="pacotes">
+<div class="pacote">
+<h3>Essencial</h3>
+<p class="preco"><small>R$</small> 79,90</p>
+<ul><li>1 vídeo comercial de 15 segundos</li><li>Formato vertical 9:16 (Reels, TikTok, Shorts)</li><li>Trilha e textos na tela</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis após o briefing</li></ul>
+<a class="btn" href="#" data-pacote="essencial">Quero o Essencial</a>
+</div>
+<div class="pacote destaque">
+<span class="selo">Mais pedido</span>
+<h3>Profissional</h3>
+<p class="preco"><small>R$</small> 147</p>
+<ul><li>1 vídeo comercial de 30 segundos</li><li>Narração profissional inclusa</li><li>Formato vertical 9:16 (Reels, TikTok, Shorts)</li><li>Roteiro pensado para o seu produto</li><li>1 revisão inclusa</li><li>Entrega em 48h úteis após o briefing</li></ul>
+<a class="btn" href="#" data-pacote="profissional">Quero o Profissional</a>
+</div>
+<div class="pacote">
+<h3>Pack 3 Vídeos</h3>
+<p class="preco"><small>R$</small> 297</p>
+<ul><li>3 vídeos comerciais de 30 segundos</li><li>Narração profissional inclusa</li><li>Vertical 9:16 + quadrado 1:1</li><li>Conteúdo para o mês inteiro</li><li>1 revisão por vídeo</li><li>Entrega em 48h úteis após o briefing</li></ul>
+<a class="btn" href="#" data-pacote="pack">Quero o Pack</a>
+</div>
+</div>
+<p class="nota">Pagamento único via Pix ou cartão. Sem assinatura, sem mensalidade. Não prometemos vendas, visualizações ou seguidores — prometemos um vídeo comercial profissional, no prazo, do jeito combinado.</p>
+
+<h2>Como funciona</h2>
+<div class="passos">
+<div class="passo"><b>1</b><p><strong>Você compra o pacote</strong> aqui na página, em menos de 2 minutos.</p></div>
+<div class="passo"><b>2</b><p><strong>Briefing no WhatsApp</strong>: você cai direto no nosso atendimento com as perguntas prontas — empresa, segmento, produto, estilo, logo e fotos.</p></div>
+<div class="passo"><b>3</b><p><strong>Recebe em 48h úteis</strong> o MP4 pronto para postar, com 1 revisão inclusa.</p></div>
+</div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso gravar alguma coisa?</summary><p>Não. O vídeo é produzido com IA a partir do seu briefing, da sua logo e das fotos do seu produto, se tiver. Você não precisa aparecer nem gravar nada.</p></details>
+<details><summary>Em quanto tempo recebo?</summary><p>48 horas úteis depois que o briefing estiver completo no WhatsApp. Se faltar alguma informação, a gente te chama antes de o prazo começar a contar.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Todo pacote inclui 1 revisão: você aponta o que quer ajustar (texto, ritmo, trilha, chamada) e a gente refaz dentro do escopo contratado.</p></details>
+<details><summary>Serve para o meu tipo de negócio?</summary><p>Atendemos empresas locais em geral: alimentação, beleza, varejo, serviços, cosméticos e mais. Se o seu caso for muito específico, o briefing no WhatsApp confirma antes da produção.</p></details>
+<details><summary>Vocês garantem vendas?</summary><p>Não — e desconfie de quem garante. A gente entrega um vídeo comercial profissional, feito para apresentar bem o seu produto. O resultado depende também da sua oferta, do seu preço e de onde você divulga.</p></details>
+
+<footer>LumeCena — vídeos que vendem<br><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Privacidade</a></footer>
+</div>
+<div class="fixo"><span>Vídeo comercial a partir de <b>R$ 79,90</b></span><a href="#" data-pacote="profissional">Quero meu vídeo</a></div>
+<script>
+const CHECKOUT={essencial:"SUBSTITUIR_CHECKOUT_ESSENCIAL",profissional:"SUBSTITUIR_CHECKOUT_PROFISSIONAL",pack:"SUBSTITUIR_CHECKOUT_PACK"};
+document.querySelectorAll('[data-pacote]').forEach(function(a){a.addEventListener('click',function(e){var u=CHECKOUT[a.dataset.pacote];if(!u||u.indexOf('SUBSTITUIR')===0){e.preventDefault();alert('Checkout em configuração. Volte em instantes.');}else{a.href=u;}});});
+</script>
+</body>
+</html>
