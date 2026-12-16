@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compra confirmada — LumeCena</title>
+<style>body{margin:0;background:#0a0a0c;color:#f5efe0;font-family:Georgia,serif;line-height:1.6}.wrap{max-width:640px;margin:0 auto;padding:48px 20px;text-align:center}.logo{font-size:24px;letter-spacing:.35em;color:#c9a227;text-transform:uppercase}h1{font-size:34px}h1 em{color:#e8c766;font-style:normal}p{color:#a8a29a}.btn{display:inline-block;background:#25d366;color:#06281a;font-weight:bold;text-decoration:none;padding:17px 30px;border-radius:12px;font-size:18px;margin:22px 0}.card{background:#141418;border:1px solid #2a2a30;border-radius:14px;padding:22px;text-align:left;color:#a8a29a}.card b{color:#e8c766}</style></head>
+<body><div class="wrap">
+<div class="logo">LumeCena</div>
+<h1>Compra confirmada. <em>Agora o briefing.</em></h1>
+<p>Toque no botão abaixo: você cai direto no nosso WhatsApp com a mensagem de briefing já preenchida — é só completar os dados da sua empresa e enviar.</p>
+<a class="btn" id="zap" href="#">Enviar meu briefing no WhatsApp</a>
+<div class="card">
+<p><b>O que acontece depois:</b></p>
+<p>1. Você envia o briefing (empresa, segmento, produto, estilo, logo/fotos).<br>
+2. Confirmamos o recebimento e o prazo.<br>
+3. Em até <b>48h úteis</b> você recebe o MP4 pronto, com 1 revisão inclusa.</p>
+</div>
+<p style="font-size:14px">Guarde o e-mail de confirmação da compra. Suporte pelo mesmo WhatsApp.</p>
+</div>
+<script>
+var msg=["Olá! Acabei de comprar um pacote de vídeo na LumeCena e vim fazer o briefing.","","Empresa: ","Segmento: ","Produto/serviço que o vídeo vai divulgar: ","Estilo que imagino (ex.: cinematográfico, divertido, elegante): ","Tenho logo/fotos para enviar: (sim/não)","","Pode me passar os próximos passos?"].join("\n");
+document.getElementById('zap').href="https://wa.me/5516981762167?text="+encodeURIComponent(msg);
+</script>
+</body></html>
