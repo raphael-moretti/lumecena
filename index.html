@@ -58,7 +58,26 @@ summary{cursor:pointer;font-size:17px;font-weight:800;color:var(--claro)}details
 footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110px}footer a{color:var(--claro)}
 .fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(7,7,8,.96);border-top:2px solid var(--dourado);padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:center;z-index:9}
 .fixo span{color:var(--cinza)}.fixo b{color:var(--claro);font-size:20px}
-.parcela{text-align:center;margin:14px 0 0}.parcela .vezes{font-size:15px;color:var(--cinza);font-weight:700;vertical-align:super}.parcela .valor{font-size:64px;font-weight:900;color:var(--claro);line-height:1}.parcela .mes{font-size:18px;color:var(--cinza);font-weight:800}.banner-parcela{background:linear-gradient(180deg,#1c1a10,var(--grafite));border:3px solid var(--dourado);border-radius:20px;padding:30px 22px;text-align:center;margin:34px auto 0;max-width:760px;box-shadow:0 0 44px rgba(224,182,46,.25)}.banner-parcela .vezes{font-size:16px;color:var(--cinza);font-weight:700;vertical-align:super}.banner-parcela .valor{font-size:clamp(64px,14vw,110px);font-weight:900;color:var(--claro);line-height:1;text-shadow:0 0 34px rgba(224,182,46,.5)}.banner-parcela .mes{font-size:22px;color:var(--creme);font-weight:900}.banner-parcela p{color:var(--cinza);margin:10px 0 0}.nota{font-size:12px;color:#8a8578;text-align:center;margin:8px 0 0}
+/* ===== Preço profissional: UMA linha, baseline alinhada, sem quebra ===== */
+.preco-linha{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:baseline;justify-content:center;gap:.14em;line-height:1;margin:0}
+.preco-linha .vezes{font-size:.24em;color:var(--cinza);font-weight:700;align-self:flex-start;margin-top:.55em;letter-spacing:.02em}
+.preco-linha .moeda{font-size:.40em;font-weight:900;color:var(--claro)}
+.preco-linha .valor{font-size:1em;font-weight:900;color:var(--claro);letter-spacing:-.02em}
+.preco-linha .mes{font-size:.26em;color:var(--creme);font-weight:800}
+.banner-parcela{position:relative;overflow:hidden;background:radial-gradient(120% 160% at 50% 0%,#2a2410 0%,#17150d 45%,var(--grafite) 100%);border:2px solid var(--dourado);border-radius:22px;padding:38px 18px 30px;text-align:center;margin:34px auto 0;max-width:760px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 44px rgba(224,182,46,.28),inset 0 1px 0 rgba(255,217,94,.35)}
+.banner-parcela:before{content:"";position:absolute;inset:7px;border:1px solid rgba(224,182,46,.35);border-radius:16px;pointer-events:none}
+.tarja{position:absolute;top:36px;right:-86px;transform:rotate(32deg);background:linear-gradient(180deg,var(--claro),var(--dourado));color:#000;font-weight:900;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:8px 64px;box-shadow:0 8px 22px rgba(0,0,0,.5);z-index:2;white-space:nowrap}
+.banner-kicker{padding-right:64px;font-weight:900;text-transform:uppercase;letter-spacing:.22em;font-size:13px;color:var(--creme);margin:0 0 10px}
+.banner-parcela .preco-linha{font-size:clamp(58px,16.5vw,104px)}
+.banner-parcela .preco-linha .valor{text-shadow:0 0 36px rgba(224,182,46,.55)}
+.banner-parcela p{color:var(--cinza);margin:14px auto 0;max-width:520px}
+.banner-parcela .cafe{display:inline-block;margin-top:16px;border:1px solid rgba(224,182,46,.55);color:var(--claro);border-radius:99px;padding:7px 16px;font-weight:800;font-size:13px;letter-spacing:.04em}
+.parcela{margin:18px 0 0}
+.parcela .preco-linha{font-size:clamp(46px,13vw,58px)}
+.nota{font-size:12px;color:#8a8578;text-align:center;margin:10px 0 0}
+.fixo-preco{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:baseline;gap:5px;color:var(--cinza);font-size:14px}
+.fixo-preco b{color:var(--claro);font-size:clamp(19px,5.4vw,23px);font-weight:900}
+@media(max-width:480px){.fixo{gap:10px;padding:10px 12px}.fixo a{padding:12px 16px;font-size:14px;white-space:nowrap}.tarja{font-size:10px;top:34px;right:-88px}}
 .fixo a{background:var(--dourado);color:#000;font-weight:900;text-decoration:none;padding:13px 24px;border-radius:12px;text-transform:uppercase}
 </style></head><body>
 <div class="topo">SEU COMERCIAL POR R$ 8,26/MÊS NO CARTÃO · VOCÊ APROVA A PRÉVIA</div>
@@ -69,7 +88,7 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 <p class="lead">A gente cria o <b>comercial da sua empresa com IA</b> — sem câmera, sem equipe, sem você aparecer. <b>Você aprova a prévia antes da entrega final</b>: nada vai pro ar sem o seu ok. Pediu hoje, amanhã ele pode estar no seu Instagram <span style="font-size:15px">(briefing em até 24h após a compra + entrega em 24h após o briefing)</span>.</p>
 <div class="selos"><span class="selo">✓ Prévia aprovada por você</span><span class="selo">R$ 8,26/mês no cartão</span><span class="selo">Pagamento único</span><span class="selo">Sem assinatura</span><span class="selo">1 revisão inclusa</span></div>
 <a class="btn cta-hero" href="#pacotes">Quero meu comercial →</a>
-<div class="banner-parcela"><div style="font-weight:900;text-transform:uppercase;letter-spacing:.08em">Seu comercial por</div><div><span class="vezes">12x de</span> <span class="valor">R$ 8,26</span><span class="mes">/mês</span></div><p>no cartão de crédito · sem assinatura, sem mensalidade de serviço — é só o parcelamento do vídeo</p><p class="nota">Parcelamento no cartão com acréscimo; total parcelado R$ 99,12. Pix e cartão à vista também disponíveis no checkout.</p></div>
+<div class="banner-parcela"><div class="tarja">Oferta de lançamento</div><p class="banner-kicker">Seu comercial por</p><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span><div><span class="cafe">☕ Menos que um café por dia</span></div><p>no cartão de crédito · sem assinatura, sem mensalidade de serviço — é só o parcelamento do vídeo</p><p class="nota">Parcelamento no cartão com acréscimo; total parcelado R$ 99,12. Pix e cartão à vista também disponíveis no checkout.</p></div>
 <p class="micro">Briefing no WhatsApp depois da compra · prévia aprovada por você</p>
 
 <h2>Veja como <em>ficaria o seu</em></h2>
@@ -104,17 +123,17 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 <p class="sub">Preço fechado, sem orçamento surpresa. Pediu hoje, amanhã ele pode estar no seu Instagram — briefing em até 24h após a compra e entrega em 24h após o briefing. Um único cliente novo já paga o vídeo.</p>
 <div class="pacotes">
 <div class="pacote"><h3>Essencial</h3><p class="para">Pra testar e postar já</p>
-<p class="parcela"><span class="vezes">12x de</span> <span class="valor">R$ 8,26</span><span class="mes">/mês</span></p><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 99,12. Pix/cartão à vista no checkout.</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span></div><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 99,12. Pix/cartão à vista no checkout.</p>
 <ul><li>1 vídeo comercial de 15s</li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Trilha + textos na tela</li><li>Prévia aprovada por você antes da entrega final</li><li>1 revisão inclusa</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="essencial">Quero o Essencial</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 
 <div class="pacote destaque"><span class="tag">★ Mais pedido</span><h3>Profissional</h3><p class="para">O comercial completo</p>
-<p class="parcela"><span class="vezes">12x de</span> <span class="valor">R$ 15,20</span><span class="mes">/mês</span></p><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 182,40. Pix/cartão à vista no checkout.</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">15,20</span><span class="mes">/mês</span></span></div><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 182,40. Pix/cartão à vista no checkout.</p>
 <ul><li>1 vídeo comercial de 30s</li><li><b style="color:var(--creme)">Narração profissional inclusa</b></li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Roteiro pensado pro seu produto</li><li>Prévia aprovada por você antes da entrega final</li><li>1 revisão inclusa</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="profissional">Quero o Profissional</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 
 <div class="pacote"><h3>Pack 3 Vídeos</h3><p class="para">Conteúdo pro mês inteiro</p>
-<p class="parcela"><span class="vezes">12x de</span> <span class="valor">R$ 30,72</span><span class="mes">/mês</span></p><p class="porvideo">3 vídeos · no cartão, sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 368,64. Pix/cartão à vista no checkout.</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">30,72</span><span class="mes">/mês</span></span></div><p class="porvideo">3 vídeos · no cartão, sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 368,64. Pix/cartão à vista no checkout.</p>
 <ul><li>3 vídeos comerciais de 30s</li><li>Narração profissional inclusa</li><li>Vertical 9:16 + quadrado 1:1</li><li>3 ângulos: produto, promoção, institucional</li><li>1 revisão por vídeo</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="pack">Quero o Pack</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 </div>
@@ -156,7 +175,7 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 
 <footer>LumeCena — vídeos que vendem<br><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Privacidade</a></footer>
 </div>
-<div class="fixo"><span>Seu comercial por <b>R$ 8,26/mês</b></span><a href="#pacotes">Quero o meu</a></div>
+<div class="fixo"><span class="fixo-preco"><span>12x de</span><b>R$ 8,26</b><span>/mês</span></span><a href="#pacotes">Quero o meu</a></div>
 <script>
 const CHECKOUT={essencial:"https://pay.kiwify.com.br/883pgmX",profissional:"https://pay.kiwify.com.br/E3Gx0uV",pack:"https://pay.kiwify.com.br/FgsxTSK"};
 document.querySelectorAll('[data-pacote]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();location.href=CHECKOUT[a.dataset.pacote];});});
