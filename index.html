@@ -60,7 +60,7 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 .fixo span{color:var(--cinza)}.fixo b{color:var(--claro);font-size:20px}
 /* ===== Preço profissional: UMA linha, baseline alinhada, sem quebra ===== */
 .preco-linha{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:baseline;justify-content:center;gap:.14em;line-height:1;margin:0}
-.preco-linha .vezes{font-size:.24em;color:var(--cinza);font-weight:700;align-self:flex-start;margin-top:.55em;letter-spacing:.02em}
+.preco-linha .vezes{font-size:.33em;color:var(--cinza);font-weight:700;align-self:flex-start;margin-top:.55em;letter-spacing:.02em}
 .preco-linha .moeda{font-size:.40em;font-weight:900;color:var(--claro)}
 .preco-linha .valor{font-size:1em;font-weight:900;color:var(--claro);letter-spacing:-.02em}
 .preco-linha .mes{font-size:.26em;color:var(--creme);font-weight:800}
@@ -79,6 +79,14 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 .fixo-preco b{color:var(--claro);font-size:clamp(19px,5.4vw,23px);font-weight:900}
 @media(max-width:480px){.fixo{gap:10px;padding:10px 12px}.fixo a{padding:12px 16px;font-size:14px;white-space:nowrap}.tarja{font-size:10px;top:34px;right:-88px}}
 .fixo a{background:var(--dourado);color:#000;font-weight:900;text-decoration:none;padding:13px 24px;border-radius:12px;text-transform:uppercase}
+.existencia{text-align:center;color:var(--cinza);font-size:15px;margin:18px auto 0;max-width:640px}.existencia b{color:var(--creme)}
+.whats{display:inline-block;margin-top:12px;border:2px solid #25d366;color:#7ee8a2;font-weight:900;text-decoration:none;padding:12px 22px;border-radius:99px;font-size:16px}
+.aprovacao-banner{margin:18px auto 0;max-width:560px;background:rgba(224,182,46,.14);border:2px solid var(--dourado);border-radius:14px;padding:14px 18px;font-weight:900;font-size:18px;color:var(--creme)}
+.aprovacao-banner span{color:var(--claro)}
+.selo-unico{display:inline-block;margin-top:14px;background:var(--dourado);color:#000;font-weight:900;border-radius:99px;padding:8px 18px;font-size:14px;text-transform:uppercase;letter-spacing:.03em}
+.exemplos-seg{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}@media(max-width:640px){.exemplos-seg{grid-template-columns:1fr 1fr;gap:12px}}
+.exemplos-seg figure{padding:10px}.exemplos-seg img{width:100%;border-radius:10px;display:block}
+.exemplos-seg figcaption{font-size:15px}.exemplos-seg figcaption span{font-size:13px}
 </style></head><body>
 <div class="topo">SEU COMERCIAL POR R$ 8,26/MÊS NO CARTÃO · VOCÊ APROVA A PRÉVIA</div>
 <div class="wrap">
@@ -86,10 +94,10 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 
 <h1>A promoção tá pronta.<br><em>E o vídeo?</em></h1>
 <p class="lead">A gente cria o <b>comercial da sua empresa com IA</b> — sem câmera, sem equipe, sem você aparecer. <b>Você aprova a prévia antes da entrega final</b>: nada vai pro ar sem o seu ok. Pediu hoje, amanhã ele pode estar no seu Instagram <span style="font-size:15px">(briefing em até 24h após a compra + entrega em 24h após o briefing)</span>.</p>
-<div class="selos"><span class="selo">✓ Prévia aprovada por você</span><span class="selo">R$ 8,26/mês no cartão</span><span class="selo">Pagamento único</span><span class="selo">Sem assinatura</span><span class="selo">1 revisão inclusa</span></div>
+<div class="selos"><span class="selo">✓ Prévia aprovada por você</span><span class="selo">R$ 8,26/mês no cartão</span><span class="selo">Pagamento único parcelado</span><span class="selo">Sem assinatura</span><span class="selo">1 revisão inclusa</span></div>
 <a class="btn cta-hero" href="#pacotes">Quero meu comercial →</a>
-<div class="banner-parcela"><div class="tarja">Oferta de lançamento</div><p class="banner-kicker">Seu comercial por</p><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span><div><span class="cafe">☕ Menos que um café por dia</span></div><p>no cartão de crédito · sem assinatura, sem mensalidade de serviço — é só o parcelamento do vídeo</p><p class="nota">Parcelamento no cartão com acréscimo; total parcelado R$ 99,12. Pix e cartão à vista também disponíveis no checkout.</p></div>
-<p class="micro">Briefing no WhatsApp depois da compra · prévia aprovada por você</p>
+<div class="banner-parcela"><div class="tarja">Oferta de lançamento</div><p class="banner-kicker">Seu comercial por</p><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span><div><span class="cafe">☕ Menos que um café por dia</span></div><div class="aprovacao-banner">✓ <span>Você aprova a prévia</span> antes da entrega final — se não aprovar, a gente ajusta</div><div><span class="selo-unico">Pagamento único parcelado — não é assinatura</span></div><p>no cartão de crédito · sem mensalidade de serviço — é só o parcelamento do vídeo</p><p class="nota">Parcelamento no cartão com acréscimo; total parcelado R$ 99,12. Pix e cartão à vista também disponíveis no checkout.</p></div>
+<p class="existencia">Feito por <b>Raphael Moretti</b>, de <b>Maringá-PR</b> · pagamento processado pela <b>Kiwify</b> (cartão ou Pix)<br><a class="whats" href="https://wa.me/5516981762167?text=Quero%20saber%20do%20v%C3%ADdeo%20comercial" target="_blank" rel="noopener">💬 Dúvida antes de comprar? Chama no WhatsApp (16) 98176-2167</a></p><p class="micro">Briefing no WhatsApp depois da compra · prévia aprovada por você</p>
 
 <h2>Veja como <em>ficaria o seu</em></h2>
 <p class="sub">Aperte o play nos exemplos reais abaixo e imagine o seu produto, a sua logo e a sua promoção no lugar. É esse padrão que você recebe — com a sua empresa na tela.</p>
@@ -97,7 +105,7 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 <figure><video controls playsinline preload="metadata" poster="assets/poster-lumecena.jpg" src="assets/exemplo-lumecena.mp4"></video><figcaption>🎬 Como ficaria o seu comercial<span>Exemplo LumeCena · 30 segundos · narração + trilha</span></figcaption></figure>
 <figure><video controls playsinline preload="metadata" poster="assets/poster-cliente.jpg" src="assets/exemplo-cliente.mp4"></video><figcaption>🍕 Segmento alimentação<span>Feito para a Peixaria &amp; Pizzaria Phoenix</span></figcaption></figure>
 </div>
-<p class="sub" style="margin-top:22px">O seu segmento entra no mesmo padrão:</p>
+<div class="exemplos-seg"><figure><img src="assets/exemplo-beleza.jpg" alt="Exemplo ilustrativo de comercial para salão de beleza" loading="lazy"><figcaption>💄 Segmento beleza<span>Exemplo ilustrativo LumeCena</span></figcaption></figure><figure><img src="assets/exemplo-varejo.jpg" alt="Exemplo ilustrativo de comercial para loja de varejo" loading="lazy"><figcaption>👕 Segmento varejo<span>Exemplo ilustrativo LumeCena</span></figcaption></figure></div><p class="sub" style="margin-top:22px">O seu segmento entra no mesmo padrão:</p>
 <div class="nichos"><span class="nicho">🍔 Hamburgueria</span><span class="nicho">🍕 Pizzaria</span><span class="nicho">💈 Barbearia</span><span class="nicho">☕ Café</span><span class="nicho">💄 Cosméticos</span><span class="nicho">👕 Loja</span><span class="nicho">🏋️ Academia</span><span class="nicho">🐾 Pet shop</span><span class="nicho">🔧 Serviços</span><span class="nicho">🏠 Imobiliária</span></div>
 
 <h2>Você aprova a prévia. <em>Só então a gente finaliza.</em></h2>
@@ -123,17 +131,17 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 <p class="sub">Preço fechado, sem orçamento surpresa. Pediu hoje, amanhã ele pode estar no seu Instagram — briefing em até 24h após a compra e entrega em 24h após o briefing. Um único cliente novo já paga o vídeo.</p>
 <div class="pacotes">
 <div class="pacote"><h3>Essencial</h3><p class="para">Pra testar e postar já</p>
-<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span></div><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 99,12. Pix/cartão à vista no checkout.</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">8,26</span><span class="mes">/mês</span></span></div><p class="porvideo">pagamento único parcelado no cartão · não é assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 99,12. Pix/cartão à vista no checkout.</p>
 <ul><li>1 vídeo comercial de 15s</li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Trilha + textos na tela</li><li>Prévia aprovada por você antes da entrega final</li><li>1 revisão inclusa</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="essencial">Quero o Essencial</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 
-<div class="pacote destaque"><span class="tag">★ Mais pedido</span><h3>Profissional</h3><p class="para">O comercial completo</p>
-<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">15,20</span><span class="mes">/mês</span></span></div><p class="porvideo">no cartão · sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 182,40. Pix/cartão à vista no checkout.</p>
+<div class="pacote destaque"><span class="tag">🎙️ Com narração · 30 segundos</span><h3>Profissional</h3><p class="para">O comercial completo</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">15,20</span><span class="mes">/mês</span></span></div><p class="porvideo">pagamento único parcelado no cartão · não é assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 182,40. Pix/cartão à vista no checkout.</p>
 <ul><li>1 vídeo comercial de 30s</li><li><b style="color:var(--creme)">Narração profissional inclusa</b></li><li>Vertical 9:16 — Reels, TikTok, Shorts, Status</li><li>Roteiro pensado pro seu produto</li><li>Prévia aprovada por você antes da entrega final</li><li>1 revisão inclusa</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="profissional">Quero o Profissional</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 
 <div class="pacote"><h3>Pack 3 Vídeos</h3><p class="para">Conteúdo pro mês inteiro</p>
-<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">30,72</span><span class="mes">/mês</span></span></div><p class="porvideo">3 vídeos · no cartão, sem assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 368,64. Pix/cartão à vista no checkout.</p>
+<div class="parcela"><span class="preco-linha"><span class="vezes">12x de</span><span class="moeda">R$</span><span class="valor">30,72</span><span class="mes">/mês</span></span></div><p class="porvideo">3 vídeos · pagamento único parcelado · não é assinatura</p><p class="nota">Parcelamento com acréscimo; total parcelado R$ 368,64. Pix/cartão à vista no checkout.</p>
 <ul><li>3 vídeos comerciais de 30s</li><li>Narração profissional inclusa</li><li>Vertical 9:16 + quadrado 1:1</li><li>3 ângulos: produto, promoção, institucional</li><li>1 revisão por vídeo</li><li>Entrega em 24h após o briefing</li></ul>
 <a class="btn" href="#" data-pacote="pack">Quero o Pack</a><p class="paymicro">Cartão em até 12x ou Pix · <b>sem assinatura</b></p></div>
 </div>
@@ -173,7 +181,7 @@ footer{text-align:center;color:var(--cinza);font-size:14px;padding:44px 20px 110
 <p class="micro">Seu comercial por R$ 8,26/mês no cartão · sem assinatura · prévia aprovada por você</p>
 </div>
 
-<footer>LumeCena — vídeos que vendem<br><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Privacidade</a></footer>
+<footer>LumeCena — vídeos que vendem<br>Feito por Raphael Moretti · Maringá-PR · pagamento processado pela Kiwify<br><a href="https://wa.me/5516981762167?text=Quero%20saber%20do%20v%C3%ADdeo%20comercial" target="_blank" rel="noopener">WhatsApp (16) 98176-2167</a> · <a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Privacidade</a></footer>
 </div>
 <div class="fixo"><span class="fixo-preco"><span>12x de</span><b>R$ 8,26</b><span>/mês</span></span><a href="#pacotes">Quero o meu</a></div>
 <script>
